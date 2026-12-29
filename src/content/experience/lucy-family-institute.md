@@ -1,6 +1,6 @@
 ---
 company: Lucy Family Institute — University of Notre Dame
-role: Volunteer software Engineer Intern
+role: Volunteer Software Engineer Intern
 period: June 2021 - August 2021
 order: 50
 ---
