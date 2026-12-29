@@ -2,9 +2,9 @@
 // Edit these values to update the hero, skills, education, and activities.
 export const site = {
   name: 'Anitej Waghray',
-  tagline: 'Computer Science student at Purdue University',
+  tagline: 'Computer Science graduate from Purdue University',
   about:
-    "Computer Science graduate of Purdue University with software engineering experience across full-stack web development, API integration, data analytics, and containerized deployment in Python, Java, Go, and JavaScript.",
+    "Computer Science graduate of Purdue University in the Travelers Engineering Development Program. I have software engineering experience across full-stack web development, API integration, data analytics, and containerized deployment in Python, Java, Go, and JavaScript.",
   email: 'aniwaghray@gmail.com',
   phone: '(574) 309-2538',
   resume: '/Anitej-Waghray-Resume.pdf',
@@ -30,7 +30,7 @@ export const site = {
     {
       school: 'Purdue University, West Lafayette, IN',
       detail: 'B.S. Computer Science',
-      period: 'August 2022 - Present',
+      period: 'August 2022 - May 2026',
     },
   ],
   activities: [
