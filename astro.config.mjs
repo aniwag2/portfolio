@@ -1,9 +1,10 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
 
+// Tailwind is wired up through postcss.config.mjs.
 // https://astro.build/config
 export default defineConfig({
   site: 'https://aniwaghray.com',
-  integrations: [tailwind()],
+  // Keep spaces between inline elements (Astro 7's default strips some of them).
+  compressHTML: true,
 });

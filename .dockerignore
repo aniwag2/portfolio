@@ -1,0 +1,8 @@
+# Keep local builds and secrets out of the image build.
+# node_modules matters most: copying it in would overwrite the patched
+# Linux packages installed by `npm ci`.
+node_modules
+dist
+.astro
+.git
+.env*

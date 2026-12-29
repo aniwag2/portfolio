@@ -1,18 +1,18 @@
 # Stage 1: Build the Astro static site
-FROM node:20-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
 # Copy manifests first to leverage Docker layer caching for installs
 COPY package.json package-lock.json ./
-RUN npm install
+RUN npm ci
 
 # Copy the rest of the source and build to /app/dist
 COPY . .
 RUN npm run build
 
 # Stage 2: Lightweight production image that serves the static output
-FROM node:20-alpine
+FROM node:24-alpine
 
 WORKDIR /app
 
